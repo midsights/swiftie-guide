@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reportes</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>👀 Reportar zona</h1>
+
+<input
+type="text"
+id="lugar"
+placeholder="Nombre de la zona o lugar">
+
+<textarea
+id="reporte"
+placeholder="Describe lo ocurrido...">
+</textarea>
+
+<h3>Calificar zona</h3>
+
+<select id="nivelSeguridad">
+
+<option value="🟢 Segura">
+🟢 Segura
+</option>
+
+<option value="🟡 Regular">
+🟡 Regular
+</option>
+
+<option value="🔴 Peligrosa">
+🔴 Peligrosa
+</option>
+
+</select>
+
+<button onclick="guardarReporte()">
+Enviar reporte
+</button>
+
+<button onclick="verReportes()">
+Ver reportes
+</button>
+
+<div id="listaReportes"></div>
+
+<button onclick="window.location.href='inicio.html'">
+⬅️ Volver
+</button>
+
+</div>
+
+<div class="menu">
+
+<button onclick="window.location.href='inicio.html'">
+🏠
+</button>
+
+<button onclick="window.location.href='rutas.html'">
+📍
+</button>
+
+<button onclick="window.location.href='reportes.html'">
+👀
+</button>
+
+<button onclick="window.location.href='emergencia.html'">
+🚨
+</button>
+
+<button onclick="window.location.href='perfil.html'">
+👤
+</button>
+
+<button onclick="window.location.href='estadisticas.html'">
+📊
+</button>
+
+<button onclick="window.location.href='ranking.html'">
+🏆
+</button>
+
+<button onclick="window.location.href='notificaciones.html'">
+🔔
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

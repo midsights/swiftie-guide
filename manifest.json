@@ -1,0 +1,16 @@
+{
+  "name": "Swiftie Guide",
+  "short_name": "Swiftie Guide",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffd6e7",
+  "theme_color": "#ff4f9a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

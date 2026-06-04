@@ -1,0 +1,313 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:linear-gradient(to bottom,#ffd6e7,#fff0f6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    width:300px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.1);
+    animation: aparecer 0.5s ease;
+}
+
+h1{
+    color:#ff4f9a;
+}
+
+p{
+    color:#666;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#ff4f9a;
+    color:white;
+
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff2d84;
+}
+
+textarea{
+
+width:100%;
+height:120px;
+
+margin-top:15px;
+
+border-radius:15px;
+border:none;
+
+padding:15px;
+
+background:#ffeaf3;
+
+font-size:16px;
+
+resize:none;
+
+}
+
+img{
+
+width:100%;
+border-radius:20px;
+margin-top:15px;
+
+}
+
+.menu{
+
+position:fixed;
+bottom:0;
+
+width:100%;
+
+display:flex;
+justify-content:space-around;
+
+background:white;
+
+padding:15px 0;
+
+box-shadow:0 -2px 10px rgba(0,0,0,0.1);
+
+}
+
+.menu button{
+
+width:50px;
+height:50px;
+
+border-radius:50%;
+
+font-size:20px;
+
+margin:0;
+
+}
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+input{
+
+width:100%;
+
+padding:15px;
+
+margin-top:15px;
+
+border:none;
+
+border-radius:15px;
+
+background:#ffeaf3;
+
+font-size:16px;
+
+box-sizing:border-box;
+
+}
+
+#mapa{
+
+height:300px;
+
+width:100%;
+
+margin-top:20px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+#listaReportes{
+
+margin-top:20px;
+
+text-align:left;
+
+}
+
+#listaReportes p{
+
+background:#ffeaf3;
+
+padding:10px;
+
+border-radius:12px;
+
+margin-bottom:10px;
+
+}
+
+#infoEmergencia{
+
+margin-top:20px;
+
+padding:15px;
+
+background:#ffeaf3;
+
+border-radius:15px;
+
+text-align:left;
+
+word-wrap:break-word;
+
+}
+
+#datosPerfil{
+
+margin-top:20px;
+
+padding:15px;
+
+background:#ffeaf3;
+
+border-radius:15px;
+
+text-align:left;
+
+}
+
+select{
+
+width:100%;
+
+padding:15px;
+
+margin-top:15px;
+
+border:none;
+
+border-radius:15px;
+
+background:#ffeaf3;
+
+font-size:16px;
+
+}
+
+.dark-mode{
+
+background:#1e1e1e;
+
+}
+
+.dark-mode .container{
+
+background:#2d2d2d;
+
+color:white;
+
+}
+
+.dark-mode p{
+
+color:#dddddd;
+
+}
+
+.dark-mode h1{
+
+color:#ff8fc0;
+
+}
+
+.dark-mode textarea,
+.dark-mode input,
+.dark-mode select{
+
+background:#444;
+
+color:white;
+
+}
+
+.dark-mode #listaReportes p{
+
+background:#444;
+
+color:white;
+
+}
+
+.dark-mode #datosPerfil{
+
+background:#444;
+
+color:white;
+
+}
+
+.dark-mode #infoEmergencia{
+
+background:#444;
+
+color:white;
+
+}
+
+#estadisticas{
+
+margin-top:20px;
+
+text-align:left;
+
+padding:15px;
+
+background:#ffeaf3;
+
+border-radius:15px;
+
+}
+
+#mensajeNotificacion{
+
+margin-top:20px;
+
+padding:15px;
+
+background:#ffeaf3;
+
+border-radius:15px;
+
+}
+

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rutas Seguras</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>📍 Rutas Seguras</h1>
+
+  <p>
+    Estas son las rutas recomendadas para moverte con más seguridad.
+  </p>
+
+  <p id="ubicacion">
+    Tu ubicación aparecerá aquí 📍
+  </p>
+
+  <button onclick="obtenerUbicacion()">
+    Obtener ubicación
+  </button>
+
+  <div id="mapa"></div>
+
+  <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+
+  <button onclick="window.location.href='inicio.html'">
+    ⬅️ Volver
+  </button>
+
+</div>
+
+<div class="menu">
+
+  <button onclick="window.location.href='inicio.html'">
+    🏠
+  </button>
+
+  <button onclick="window.location.href='rutas.html'">
+    📍
+  </button>
+
+  <button onclick="window.location.href='reportes.html'">
+    👀
+  </button>
+
+  <button onclick="window.location.href='emergencia.html'">
+    🚨
+  </button>
+<button onclick="window.location.href='perfil.html'">
+👤
+</button>
+
+<button onclick="window.location.href='notificaciones.html'">
+🔔
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</body>
+</html>
